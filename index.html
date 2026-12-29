@@ -1,14 +1,263 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
-  <head>
-    <meta charset="UTF-8" />
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ARCH'ANGEL - Psy-Techno Experimental</title>
+<meta name="description" content="Arch'Angel, psy-techno experimental do artista e DJ brasileiro Ícaro Archanjo. Músicas, fotos, serviços de áudio, aulas e contato para bookings.">
+<link rel="icon" type="image/png" href="/archangel-symbol.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
+<style>
+:root{color-scheme:dark;--red:#e01b22;--deep:#991014;--line:#5c0d11;--ink:#fff;--soft:#e9c9c8}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px;background:#000}
+body{margin:0;color:var(--ink);font:16px/1.65 Poppins,system-ui,sans-serif;overflow-x:clip}
+#fundo{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+h1,h2,h3,p,ul,figure,blockquote{margin:0;padding:0}ul{list-style:none}
+h2{font-weight:700;font-size:clamp(36px,5vw,60px);line-height:1.08;letter-spacing:-.01em;text-wrap:balance}
+h3{font-weight:600;font-size:21px;line-height:1.25}
+a{color:inherit;text-underline-offset:.2em}img,iframe{display:block;max-width:100%}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.in{width:min(1200px,100% - 40px);margin-inline:auto}
+section{padding-block:clamp(64px,8vw,112px);position:relative}
+.vidro{background:rgba(0,0,0,.84);border:1px solid var(--line);border-radius:16px;box-shadow:0 0 34px rgba(224,27,34,.2);padding:clamp(24px,4vw,52px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 24px;border-radius:10px;border:1px solid var(--red);font:600 16px/1.2 Poppins,system-ui,sans-serif;text-decoration:none;cursor:pointer;background:#000;color:#fff;transition:background .2s,box-shadow .2s}
+.btn:hover{background:#2a0507;box-shadow:0 0 22px rgba(224,27,34,.5)}
+.cheio{background:#c8141b}.cheio:hover{background:var(--red)}
+.act{display:flex;flex-wrap:wrap;gap:14px}
+cite{display:block;font-style:normal;color:var(--soft);font-size:15px;margin-top:12px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<canvas id="fundo" aria-hidden="true"></canvas>
 
-    <link rel="icon" type="image/png" href="/archangel-symbol.png" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>ARCH'ANGEL - Psy-Techno Experimental</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+<style>
+#topo{position:relative}
+h1{mix-blend-mode:screen}h1 img{width:100%;height:auto}
+nav{position:sticky;top:0;z-index:9;background:rgba(0,0,0,.9);border-block:1px solid var(--line)}
+nav .in{display:flex;align-items:center;justify-content:center;gap:8px 10px;min-height:62px;padding-block:8px}
+nav a,nav button{display:flex;align-items:center;min-height:44px;padding:4px 14px;border-radius:9px;border:0;background:none;color:#fff;font:500 15px Poppins,sans-serif;text-decoration:none;cursor:pointer;white-space:nowrap}
+nav a:hover,nav button:hover{background:#2a0507}nav button{border:1px solid var(--line)}
+@media(max-width:860px){nav .in{justify-content:flex-start;overflow-x:auto;width:100%;padding-inline:14px;scrollbar-width:none}nav a,nav button{flex:none}nav button{order:-1}}
+</style>
+<header id="topo"><h1><picture><source media="(max-width:700px)" srcset="/site/banner-m.webp"><img src="/site/banner.webp" alt="Arch'Angel" width="2880" height="1620"></picture></h1></header>
+<nav><div class="in">
+  <a href="https://drive.google.com/drive/folders/1uAH9GudciJm-CYi7QoG7lyd09oqo8x25?usp=sharing" data-en="Press material">Material presskit</a><a href="#projeto" data-en="The project">O projeto</a><a href="#ouca" data-en="Listen">Ouça</a><a href="#servicos" data-en="Audio services">Serviços de áudio</a><a href="#galeria" data-en="Gallery">Galeria</a><a href="#aulas" data-en="Lessons">Aulas</a><a href="#contato" data-en="Contact">Contato</a>
+  <button id="lang" aria-label="Switch to English">EN</button>
+</div></nav>
+
+<style>
+#projeto .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:0 24px;align-items:center}
+.foto{position:relative;z-index:1;margin-right:-64px}
+.foto::before{content:"";position:absolute;inset:4% 6% 12%;background:radial-gradient(closest-side,rgba(224,27,34,.55),transparent)}
+.foto img{position:relative;width:100%;height:auto}
+#projeto .vidro{padding-left:clamp(24px,7vw,92px)}
+#projeto .t{display:grid;gap:1em;margin:22px 0 28px;max-width:38em}#projeto .t p:first-child{font-size:19px;font-weight:500;line-height:1.55}
+#projeto blockquote{border-top:1px solid var(--line);padding-top:24px;margin-bottom:28px;font-style:italic;font-size:18px;max-width:34em}
+@media(max-width:860px){#projeto .in{grid-template-columns:minmax(0,1fr)}.foto{margin:0 auto -70px;width:min(88%,420px)}#projeto .vidro{padding:92px 24px 28px}}
+</style>
+<section id="projeto"><div class="in">
+  <div class="foto"><img src="/site/retrato.webp" alt="Ícaro Archanjo de frente, com poncho listrado, em preto, branco e vermelho" width="1200" height="1617"></div>
+  <div class="vidro">
+    <h2 data-en="The project">O projeto</h2>
+    <div class="t">
+      <p data-en="Arch'Angel is the sound ritual of Brazilian artist and DJ Ícaro Archanjo. Experimental sound that sharpens the sensory and the extrasensory, waking something only those who allow it can feel.">Arch'Angel é o ritual sonoro do artista e DJ brasileiro Ícaro Archanjo. Som experimental que aguça os sentidos sensoriais e os extrassensoriais, despertando algo que só quem se permite, sente.</p>
+      <p data-en="A deep, singular and introspective listening experience that takes you into the depths of yourself.">Uma experiência auditiva profunda, única e introspectiva, que te leva às profundezas de ti mesmo.</p>
+      <p data-en="Each track is a key, carefully forged to carry subconscious codes. A hypnotic immersion designed to guide the mind through the “veil of Maya”, towards a deep inner reconnection.">Cada track é uma chave, cuidadosamente forjada para transmitir códigos subconscientes. É uma imersão hipnótica desenhada para guiar a mente através do “véu de Maya”, promovendo uma profunda reconexão interna.</p>
+      <p data-en="Arch'Angel has a living meaning. Feel the message pulse inside you.">Arch'Angel tem significado vivo. Sinta a mensagem pulsar dentro de ti.</p>
+    </div>
+    
+    <blockquote><span data-en="“I want to touch you in the most sincere and honest way possible, using this wonderful tool that is music.”">“Quero te tocar da forma mais sincera e honesta possível, usando essa ferramenta maravilhosa que é a música.”</span><cite>Ícaro Archanjo de Lima</cite></blockquote>
+    <div class="act"><a class="btn cheio" href="https://drive.google.com/drive/folders/1uAH9GudciJm-CYi7QoG7lyd09oqo8x25?usp=sharing" data-en="Open press material">Abrir material presskit</a><a class="btn" href="https://wa.me/5511997429410" data-en="Message on WhatsApp">Chamar no WhatsApp</a></div>
+  </div>
+</div></section>
+
+<style>
+#ouca .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 56px;align-items:start}
+#ouca .cab{grid-column:1/-1;max-width:44em}#ouca .cab p{margin-top:12px;color:var(--soft);font-size:17px}
+.kal{position:sticky;top:88px}
+#kal{width:100%;max-width:calc(100vh - 190px);margin-inline:auto;aspect-ratio:1;border-radius:50%;display:block;cursor:grab;touch-action:pan-y;background:#140203;box-shadow:0 0 70px rgba(224,27,34,.38)}#kal:active{cursor:grabbing}
+.ctl{display:flex;align-items:center;gap:14px;margin:18px auto 0;max-width:380px}
+input[type=range]{flex:1;accent-color:var(--red);height:44px}
+.pl{background:#000;border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:22px;transition:border-color .3s,box-shadow .3s}
+.pl.on{border-color:var(--red);box-shadow:0 0 30px rgba(224,27,34,.4)}
+.pl .c{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:12px}.pl .c a{font-size:15px;color:var(--soft)}
+.pl iframe{width:100%;border:0;border-radius:10px;background:#0d0d0d}.pl iframe+iframe{margin-top:10px}
+.fb li{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-top:1px solid #330709}.fb p{color:var(--soft);font-size:15px;margin-top:10px}
+@media(max-width:860px){#ouca .in{grid-template-columns:minmax(0,1fr)}.kal{position:static}}
+</style>
+<section id="ouca"><div class="in">
+  <div class="cab"><h2 data-en="Listen">Ouça</h2><p data-en="Press play and stay here. The kaleidoscope changes with each player, and you can spin it with your finger or mouse.">Dê o play e fique por aqui. O caleidoscópio muda a cada player, e você pode girar com o dedo ou o mouse.</p></div>
+  <div class="kal"><canvas id="kal" role="img" aria-label="Caleidoscópio vermelho e preto feito com a arte e as fotos do Arch'Angel"></canvas>
+    <div class="ctl"><label for="esp" data-en="Mirrors">Espelhos</label><input type="range" id="esp" min="3" max="16" value="8"></div></div>
+  <div id="players"></div>
+</div></section>
+
+<style>
+#servicos .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 56px;align-items:end;margin-bottom:32px}#servicos .top p{color:var(--soft);font-size:17px}
+.wave{position:relative;background:#000;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.wave canvas{display:block;width:100%;height:clamp(180px,22vw,270px)}
+.wave input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.wave input:focus-visible+.cap{outline:3px solid #fff;outline-offset:-5px}
+.wave .cap{position:absolute;inset:auto 0 0;display:flex;justify-content:space-between;padding:0 20px 12px;font-weight:600;pointer-events:none;text-shadow:0 0 6px #000,0 0 6px #000}
+.nt{font-size:14px;color:var(--soft);margin:10px 0 40px}
+.sv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 44px}.sv h3{margin-bottom:14px}.sv li{padding:10px 0;border-top:1px solid var(--line);line-height:1.45}
+.fim{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;margin-top:36px;color:var(--soft)}
+@media(max-width:860px){#servicos .top,.sv{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="servicos"><div class="in vidro">
+  <div class="top"><h2 data-en="Sound architecture">Arquitetura de som</h2>
+  <p data-en="Mixing, mastering and technical growth. From surgical adjustment to final impact, for the dancefloor and for streaming.">Mixagem, masterização e evolução técnica. Do ajuste cirúrgico ao impacto final, para pista e streaming.</p></div>
+  <div class="wave"><canvas id="onda"></canvas><input type="range" id="corte" min="0" max="100" value="46" aria-label="Comparar a onda antes e depois da masterização"><div class="cap"><span data-en="Your mix">Sua mix</span><span data-en="Finished">Finalizada</span></div></div>
+  <p class="nt" data-en="Drag to compare. Illustration, not a real track.">Arraste para comparar. Ilustração, não é uma track real.</p>
+  <div class="sv">
+    <div><h3 data-en="Mixing and mastering">Mixagem e masterização</h3><ul>
+      <li data-en="Professional mixing and mastering">Mixagem e masterização profissionais</li><li data-en="Balance correction and stereo image">Correção de balanceamento e imagem estéreo</li><li data-en="Depth, space and sonic narrative">Profundidade, espaço e narrativa sonora</li><li data-en="Adjustments focused on emotion and impact">Ajustes focados em emoção e impacto</li><li data-en="Emotional dynamics preserved">Preservação de dinâmica emocional</li><li data-en="Sound aesthetic coherent with the project">Estética sonora coerente com o projeto</li></ul></div>
+    <div><h3 data-en="Structural analysis">Análise estrutural</h3><ul>
+      <li data-en="Track diagnosis">Diagnóstico da track</li><li data-en="What to remove, what to reinforce">O que remover, o que reforçar</li><li data-en="Direction for mix, arrangement and texture">Direção de mixagem, arranjo e textura</li><li data-en="Subtle, strategic equalisation">Equalização sutil e estratégica</li><li data-en="The fundamentals of a good master">Os fundamentos de uma boa masterização</li><li data-en="The fastest path to a good workflow">O caminho mais rápido para ter um bom workflow</li><li data-en="Dissolving fears into musical possibilities">A dissolução dos medos em possibilidades musicais</li></ul></div>
+    <div><h3 data-en="For those who">Para quem</h3><ul>
+      <li data-en="Already have a live set">Já tem o seu live set</li><li data-en="Already play DJ sets">Já toca DJ sets</li><li data-en="Want to release albums, EPs and singles">Quer lançar álbuns, EPs e singles</li><li data-en="Want lessons in music production">Quer aulas de produção musical</li><li data-en="Want lessons in advanced mixing and mastering">Quer aulas de mixagem e masterização avançada</li></ul></div>
+  </div>
+  <div class="fim"><a class="btn dark" href="https://wa.me/5511997429410?text=ola%20quero%20fazer%20um%20orcamento%20de%20mix%2Fmaster" data-en="Request a mix/master quote">Pedir orçamento de mix/master</a><span data-en="Quotes and availability by WhatsApp.">Orçamentos e disponibilidade pelo WhatsApp.</span></div>
+</div></section>
+
+<style>
+#galeria h2{margin-bottom:28px}
+.gal{display:flex;gap:10px;padding-inline:10px}
+.gal button{position:relative;padding:0;border:0;background:#000;cursor:zoom-in;overflow:hidden;display:block;border-radius:8px}
+.gal img{width:100%;height:100%;object-fit:cover}.gal .cor{position:absolute;inset:0;opacity:0;transition:opacity .5s}
+.vd span{position:absolute;left:10px;right:10px;bottom:10px;padding:11px 6px;border-radius:9px;background:#c8141b;font:600 15px/1.2 Poppins,sans-serif;color:#fff}
+.gal button:hover .cor,.gal button:focus-visible .cor{opacity:1}
+@media(max-width:700px){.gal{flex-wrap:wrap}.gal button:first-child,.gal .vd{flex:1 1 100%!important}.gal .vd{aspect-ratio:1/1.1}}
+dialog{border:0;padding:0;background:rgba(0,0,0,.96);width:100vw;height:100dvh;max-width:none;max-height:none;color:#fff}
+dialog video{width:100%;height:100%;padding:68px 12px 76px}dialog [hidden]{display:none}
+dialog img{width:100%;height:100%;object-fit:contain;padding:68px 12px 76px}
+dialog button{position:absolute;min-height:48px;border:1px solid var(--red);border-radius:10px;background:#000;color:#fff;font:600 15px Poppins,sans-serif;padding:0 18px;cursor:pointer}
+#fx{top:10px;right:14px}#ant{bottom:14px;left:14px}#prx{bottom:14px;right:14px}
+</style>
+<section id="galeria">
+  <div class="in"><h2 data-en="Artist gallery">Galeria do artista</h2></div>
+  <div class="gal" id="gal">
+    <button style="flex:1.44"><img src="/site/foto-quintal-v.jpg" alt="Ícaro tocando ao ar livre, de poncho, com mandala na mesa" width="1300" height="903"><img class="cor" src="/site/foto-quintal.jpg" alt=""></button>
+    <button style="flex:.756"><img src="/site/foto-cabine-v.jpg" alt="Ícaro na cabine, ajustando os equipamentos" width="750" height="992"><img class="cor" src="/site/foto-cabine.jpg" alt=""></button>
+    <button style="flex:.916"><img src="/site/foto-pista-v.jpg" alt="Ícaro de costas na cabine, com a pista dançando à frente" width="722" height="788"><img class="cor" src="/site/foto-pista.jpg" alt=""></button>
+    <button style="flex:.5625" class="vd" aria-label="Assistir ao vídeo da apresentação"><img src="/site/video-capa.jpg" alt="Vídeo: Ícaro tocando ao vivo" width="720" height="1280"><span data-en="Watch the set">Assistir ao vídeo</span></button>
+  </div>
+</section>
+<dialog id="dlg" aria-label="Foto ampliada"><img alt=""><video hidden controls playsinline preload="none" src="/site/video.mp4" poster="/site/video-capa.jpg"></video><button id="fx" data-en="Close">Fechar</button><button id="ant" data-en="Previous">Anterior</button><button id="prx" data-en="Next">Próxima</button></dialog>
+
+<style>
+#aulas .vidro{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:36px 56px;align-items:center}
+#aulas .t{display:grid;gap:1em;margin:20px 0 28px;font-size:17px;max-width:38em}#aulas .vidro>img{width:min(100%,300px);height:auto;margin-inline:auto}
+@media(max-width:860px){#aulas .vidro{grid-template-columns:minmax(0,1fr)}#aulas .vidro>img{width:180px}}
+</style>
+<section id="aulas"><div class="in vidro">
+  <div><h2 data-en="Path and lessons">Caminho e aulas</h2><div class="t">
+      <p data-en="Faithfully following the path of true expression through music, Arch'Angel has been earning his space and taking part in collaborative projects such as Legatus coletivo and Square Garden festival.">Seguindo fielmente o caminho da expressão real através da música, Arch'Angel vem conquistando seu espaço, participando de projetos colaborativos como a Legatus coletivo e o Square Garden festival, entre outros.</p>
+      <p data-en="He also gives volunteer music production lessons to friends and acquaintances who share the dream of expressing their light through music.">Também dá aulas voluntárias de produção musical para amigos e conhecidos que têm o sonho de expressar a sua luz através da música.</p>
+    </div>
+  <a class="btn cheio" href="https://wa.me/5511997429410?text=Se%20voce%20quer%20aprender%20producao%20musical%20do%20zero%2C%20quero%20mais%20informacoes" data-en="Learn music production from scratch">Aprender produção musical do zero</a></div>
+  <img src="/site/simbolo.webp" alt="">
+</div></section>
+
+<style>
+#contato{overflow:hidden;padding-bottom:0}
+#contato .pn{position:absolute;right:0;bottom:0;width:min(66%,900px);mix-blend-mode:screen;opacity:.8;-webkit-mask:radial-gradient(95% 100% at 88% 100%,#000 45%,transparent 92%);mask:radial-gradient(95% 100% at 88% 100%,#000 45%,transparent 92%)}
+#contato .in{position:relative}#contato h2{font-size:clamp(38px,6vw,76px);max-width:11em}
+#contato .num{font-size:19px;margin:18px 0 24px}
+.rs{display:flex;flex-wrap:wrap;gap:4px 26px;margin-top:26px;font-weight:500}.rs a{padding:10px 0}
+#contato blockquote{font-size:clamp(18px,1.9vw,22px);font-style:italic;max-width:25em;margin-top:clamp(56px,7vw,96px)}
+footer{display:flex;align-items:center;gap:18px;margin-top:56px;padding:22px 0 30px;font-size:14px;text-shadow:0 0 8px #000,0 0 8px #000}footer img{height:60px;width:auto}
+@media(max-width:860px){#contato .pn{width:130%;opacity:.38}}
+</style>
+<section id="contato">
+  <img class="pn" src="/site/penas.webp" alt="">
+  <div class="in">
+    <h2 data-en="Open for labels, collabs and bookings">Aberto a gravadoras, collabs e bookings</h2>
+    <p class="num">WhatsApp +55 11 99742-9410</p>
+    <div class="act"><a class="btn cheio" href="https://wa.me/5511997429410" data-en="Message on WhatsApp">Chamar no WhatsApp</a><a class="btn" href="https://drive.google.com/drive/folders/1uAH9GudciJm-CYi7QoG7lyd09oqo8x25?usp=sharing" data-en="Open press material">Abrir material presskit</a></div>
+    <div class="rs"><a href="https://www.instagram.com/arch.angel.oficial/">Instagram</a><a href="https://open.spotify.com/artist/4DOKilPHgnYuXqq5VOVFSc">Spotify</a><a href="https://soundcloud.com/archangeloficial">SoundCloud</a><a href="https://archangelll333.bandcamp.com">Bandcamp</a></div>
+    <blockquote><span data-en="“Music has the power to unite, and so to change a whole nation that still lives in the illusion of separation.”">“A música tem o poder de unir, e portanto, de mudar toda uma nação que ainda vive na ilusão da separação.”</span><cite>Ícaro Archanjo de Lima</cite></blockquote>
+    <footer><img src="/site/simbolo.webp" alt=""><span data-en="© 2026 Arch'Angel. All rights reserved.">© 2026 Arch'Angel. Todos os direitos reservados.</span></footer>
+  </div>
+</section>
+
+<script src="/site/texturas.js"></script>
+<script>{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+
+
+// players
+const PL=[
+ {n:'SoundCloud',u:'https://soundcloud.com/archangeloficial',f:[['https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/archangeloficial&color=%23c8161d&auto_play=false&hide_related=true&show_comments=false&show_reposts=false&show_teaser=false&visual=true',520,'']],t:['Araticum','Sacramentum','Yakuwan Ninawan','Ânima','Divinorum Fragmentum']},
+ {n:'Spotify',u:'https://open.spotify.com/artist/4DOKilPHgnYuXqq5VOVFSc',f:[['https://open.spotify.com/embed/artist/4DOKilPHgnYuXqq5VOVFSc?utm_source=generator&theme=0',352,'']],t:['Araticum','Structural Decay','Fel','Lumen Intersticial','Gulfoss','Silent Revolution']},
+ {n:'Bandcamp',sub:' em .WAV',u:'https://archangelll333.bandcamp.com',f:[3424674687,2539249662].map(i=>[`https://bandcamp.com/EmbeddedPlayer/track=${i}/size=large/bgcol=000000/linkcol=e01b22/tracklist=false/artwork=small/transparent=true/`,120,'']),t:['Work Light','Obsidian']}];
+$('#players').innerHTML=PL.map(p=>`<div class="pl"><div class="c"><h3>${p.n}${p.sub?`<span data-en=" in .WAV">${p.sub}</span>`:''}</h3><a href="${p.u}" data-en="Open profile">Abrir perfil</a></div><div class="q"></div></div>`).join('');
+const cx=$$('.pl');
+// onde a hospedagem bloqueia players externos (como na prévia do Claude), mostra a lista no lugar
+document.addEventListener('securitypolicyviolation',e=>{if(!/^(frame|child)-src/.test(e.effectiveDirective||e.violatedDirective))return;PL.forEach((p,i)=>{if(p.f.some(f=>new URL(f[0]).host===(()=>{try{return new URL(e.blockedURI).host}catch{return''}})())){const q=cx[i].querySelector('.q');if(q.dataset.fb)return;q.dataset.fb=1;q.innerHTML=`<div class="fb"><ul>${p.t.map(t=>`<li>${t}</li>`).join('')}</ul><p>${en?'The player shows here once the site is on your own domain.':'O player aparece aqui quando o site estiver no seu domínio.'}</p></div>`}})});
+
+$$('a[href^=http]').forEach(a=>{a.target='_blank';a.rel='noopener'});
+// idioma
+let en=false;const tx=$$('[data-en]');tx.forEach(e=>e.dataset.pt=e.textContent);
+const setL=v=>{en=v;tx.forEach(e=>e.textContent=en?e.dataset.en:e.dataset.pt);document.documentElement.lang=en?'en':'pt-BR';$('#lang').textContent=en?'PT':'EN';$('#lang').setAttribute('aria-label',en?'Mudar para português':'Switch to English');try{localStorage.setItem('aa-lang',en?'en':'pt')}catch{}};
+$('#lang').onclick=()=>setL(!en);try{if(localStorage.getItem('aa-lang')==='en')setL(true)}catch{}
+
+// fundo: linhas vermelhas em 3D
+{const c=$('#fundo'),g=c.getContext('2d');let w,h,r,mx=0,my=0,tx=0,ty=0;
+ const L=Array.from({length:9},(_,i)=>({y:(i-4)*150+(i%2?40:-30),z:((i*5)%9-4)*110,a:150+(i*47)%110,k:.0021+(i%4)*.00055,v:(i%2?1:-1)*(.2+(i%3)*.07),p:i*1.9,b:120+(i*61)%160}));
+ const rs=()=>{r=Math.min(devicePixelRatio,1.5);w=innerWidth;h=innerHeight;c.width=w*r;c.height=h*r;if(calm)fr(4000)};
+ const fr=n=>{const t=n/1000;mx+=(tx-mx)*.04;my+=(ty-my)*.04;g.setTransform(r,0,0,r,0,0);g.clearRect(0,0,w,h);
+  const A=Math.sin(t*.11)*.5+mx*.35,B=Math.sin(t*.083)*.2+my*.2+scrollY*.00012,ca=Math.cos(A),sa=Math.sin(A),cb=Math.cos(B),sb=Math.sin(B),F=900,S=Math.max(w,900)*1.25,N=120,seg=[];
+  for(const l of L){let q=null;for(let i=0;i<=N;i++){const X=(i/N-.5)*2*S,Y=(l.y+Math.sin(X*l.k+t*l.v+l.p)*l.a)*Math.max(h,700)/900,Z=l.z+Math.sin(X*l.k*.8-t*l.v*1.3+l.p*2)*l.b*1.6;
+   const x1=X*ca+Z*sa,z1=-X*sa+Z*ca,y1=Y*cb-z1*sb,z2=Y*sb+z1*cb,d=F+z2;if(d<140){q=null;continue}const s=F/d,p=[w/2+x1*s,h/2+y1*s,s];if(q)seg.push([q,p,(q[2]+s)/2]);q=p}}
+  seg.sort((a,b)=>a[2]-b[2]);
+  for(const [a,b,s] of seg){const m=Math.min(1,Math.max(.16,(s-.45)*.95));g.beginPath();g.moveTo(a[0],a[1]);g.lineTo(b[0],b[1]);g.strokeStyle=`rgba(200,16,22,${(.1*m).toFixed(3)})`;g.lineWidth=16*s;g.lineCap='butt';g.stroke();g.lineCap='round';g.strokeStyle=`rgb(${Math.round(60+165*m)},${Math.round(8+16*m)},${Math.round(10+20*m)})`;g.lineWidth=Math.max(.8,2.7*s);g.stroke()}
+  if(!calm)requestAnimationFrame(fr)};
+ addEventListener('resize',rs);addEventListener('pointermove',e=>{tx=e.clientX/w-.5;ty=e.clientY/h-.5},{passive:true});rs();if(!calm)requestAnimationFrame(fr)}
+
+// caleidoscópio
+const cv=$('#kal'),gl=cv.getContext('webgl',{alpha:false});let cur=0,prev=0,mix=1,ang=0,vel=0,seg=8,seen=false,last=0,time=0,toca=1;
+if(gl){
+ const sh=(t,s)=>{const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);return o},P=gl.createProgram();
+ gl.attachShader(P,sh(gl.VERTEX_SHADER,'attribute vec2 p;void main(){gl_Position=vec4(p,0,1);}'));
+ gl.attachShader(P,sh(gl.FRAGMENT_SHADER,`precision highp float;uniform vec2 r;uniform float t,a,n,m,s0,s1;uniform sampler2D A,B;
+ vec2 fold(vec2 u,float s){float d=length(u),g=atan(u.y,u.x)+a*.35,w=6.28318/n;g=abs(mod(g,w)-w*.5);
+  vec2 q=vec2(cos(g),sin(g))*d*(.62+.1*sin(t*.11+s));float c=cos(t*.05+s*2.+a*.5),k=sin(t*.05+s*2.+a*.5);q=mat2(c,-k,k,c)*q+vec2(.5+.22*sin(t*.07+s*1.7),.5+.22*cos(t*.06+s*2.3));return q;}
+ void main(){vec2 u=(gl_FragCoord.xy*2.-r)/r.y;vec3 x=texture2D(A,fold(u,s0)).rgb,y=texture2D(B,fold(u,s1)).rgb;float e=smoothstep(0.,.35,m*1.35-length(u)*1.);vec3 c=mix(x,y,m>=1.?1.:e);
+ float l=smoothstep(.03,1.,dot(c,vec3(.45,.4,.25)));c=mix(vec3(.02,0.,.004),vec3(.86,.06,.085),smoothstep(0.,.6,l));c=mix(c,vec3(1.,.9,.87),smoothstep(.86,1.,l)*.75);c*=1.1-.3*length(u);gl_FragColor=vec4(c,1);}`));
+ gl.linkProgram(P);gl.useProgram(P);gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);gl.enableVertexAttribArray(0);gl.bindAttribLocation(P,0,'p');const pl=gl.getAttribLocation(P,'p');gl.enableVertexAttribArray(pl);gl.vertexAttribPointer(pl,2,gl.FLOAT,false,0,0);
+ const U=n=>gl.getUniformLocation(P,n),u={r:U('r'),t:U('t'),a:U('a'),n:U('n'),m:U('m'),s0:U('s0'),s1:U('s1'),A:U('A'),B:U('B')};
+ const tex=TEX.map(src=>{const o=gl.createTexture(),i=new Image;gl.bindTexture(gl.TEXTURE_2D,o);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,1,1,0,gl.RGBA,gl.UNSIGNED_BYTE,new Uint8Array([29,11,69,255]));
+  i.onload=()=>{gl.bindTexture(gl.TEXTURE_2D,o);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,i);gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.MIRRORED_REPEAT);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.MIRRORED_REPEAT);draw()};i.src=src;return o});
+ const draw=()=>{const w=Math.round(cv.clientWidth*Math.min(devicePixelRatio,2));if(cv.width!==w){cv.width=cv.height=w}gl.viewport(0,0,w,w);gl.uniform2f(u.r,w,w);gl.uniform1f(u.t,time);gl.uniform1f(u.a,ang);gl.uniform1f(u.n,seg);gl.uniform1f(u.m,mix);gl.uniform1f(u.s0,prev*1.3);gl.uniform1f(u.s1,cur*1.3);
+  gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,tex[prev%tex.length]);gl.uniform1i(u.A,0);gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,tex[cur%tex.length]);gl.uniform1i(u.B,1);gl.drawArrays(gl.TRIANGLES,0,3)};
+ const loop=n=>{if(!seen)return;const d=Math.min(.05,(n-last)/1000);last=n;time+=d*toca;mix=Math.min(1,mix+d*1.1);ang+=vel;vel*=.94;draw();requestAnimationFrame(loop)};
+ const io=new IntersectionObserver(([e])=>{const s=seen;seen=e.isIntersecting&&!calm;if(seen&&!s){last=performance.now();requestAnimationFrame(loop)}});io.observe(cv);
+ const pick=i=>{cx.forEach((e,j)=>e.classList.toggle('on',j===i));if(i===cur)return;prev=cur;cur=i;mix=calm?1:0;if(calm)draw()};
+ cx.forEach((e,i)=>e.addEventListener('pointerenter',()=>pick(i)));
+ // clique dentro do player: o foco vai para o iframe e o caleidoscópio acelera
+ addEventListener('blur',()=>setTimeout(()=>{const f=document.activeElement;if(f?.tagName==='IFRAME'){pick(cx.findIndex(e=>e.contains(f)));toca=2.6}}));
+ let px=null;cv.onpointerdown=e=>{px=e.clientX;cv.setPointerCapture(e.pointerId)};cv.onpointermove=e=>{if(px===null)return;vel=(e.clientX-px)*.006;px=e.clientX;if(calm){ang+=vel;draw()}};cv.onpointerup=cv.onpointercancel=()=>px=null;
+ $('#esp').oninput=e=>{seg=+e.target.value;draw()};const ro=new ResizeObserver(draw);ro.observe(cv);
+}else{cv.style.background=`url(${TEX[0]}) center/cover`;$('.ctl').hidden=true}
+
+// onda antes/depois
+const on=$('#onda'),ct=$('#corte');let s=7;const rnd=()=>(s=(s*16807)%2147483647)/2147483647,N=260;
+const W=Array.from({length:N},(_,i)=>{const k=1-(i%16)/16,sec=.55+.45*Math.sin(i/N*Math.PI*2.4-.6)**2;return{a:Math.min(.5,(rnd()**2.2*.75+k*k*.22)*(i%37<5?2.1:.62)),o:(rnd()-.5)*.16,b:(.34+.6*k**1.6+rnd()*.12)*sec*.86}});
+const wav=()=>{const r=Math.min(devicePixelRatio,2),w=on.clientWidth,h=on.clientHeight;on.width=w*r;on.height=h*r;const c=on.getContext('2d');c.scale(r,r);const cut=ct.value/100*w,b=w/N,m=h*.47;
+ W.forEach((q,i)=>{const x=i*b,L=x<cut,v=(L?q.a:q.b)*h*.44,y=m+(L?q.o*h*.5:0);c.fillStyle=L?'#7d6a6b':i%16===0?'#fff':'#e01b22';c.fillRect(x,y-v,Math.max(1,b*.62),v*2)});
+ c.fillStyle='#fff';c.fillRect(cut-1.5,0,3,h);c.beginPath();c.ellipse(cut,m,26,14,0,0,7);c.fill();c.fillStyle='#c8141b';c.beginPath();c.arc(cut,m,8,0,7);c.fill()};
+ct.oninput=wav;const rw=new ResizeObserver(wav);rw.observe(on);
+
+// galeria
+const dl=$('#dlg'),im=$('#dlg img'),ph=$$('#gal .cor'),al=$$('#gal img:not(.cor)'),vd=$('#dlg video');let gi=0;const show=i=>{const n=ph.length+1;gi=(i+n)%n;const v=gi===ph.length;im.hidden=v;vd.hidden=!v;if(v)vd.play().catch(()=>{});else{vd.pause();im.src=ph[gi].src;im.alt=al[gi].alt}};
+$$('#gal button').forEach((b,i)=>b.onclick=()=>{show(i);dl.showModal()});$('#fx').onclick=()=>dl.close();dl.addEventListener('close',()=>vd.pause());$('#ant').onclick=()=>show(gi-1);$('#prx').onclick=()=>show(gi+1);
+dl.onclick=e=>{if(e.target===im||e.target===dl)dl.close()};dl.onkeydown=e=>{if(e.key==='ArrowLeft')show(gi-1);if(e.key==='ArrowRight')show(gi+1)};
+PL.forEach((p,i)=>{const q=cx[i].querySelector('.q');p.f.forEach(([u,h,k])=>{const f=document.createElement('iframe');f.src=u;f.height=h;f.className=k;f.title='Player '+p.n;f.loading='lazy';f.allow='autoplay; encrypted-media; clipboard-write; fullscreen';q.append(f)})});
+}</script>
+</body>
 </html>
